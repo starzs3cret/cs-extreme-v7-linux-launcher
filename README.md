@@ -8,6 +8,13 @@ This repository contains launcher scripts tailored to run **Counter-Strike Extre
 * `gamescope`
 * `mangohud`
 
+### Wine Sub-components (Installed automatically via winetricks)
+* `corefonts` (Microsoft Core Fonts)
+* `comctl32` (Common Controls)
+* `comctl32ocx` (Common Controls OCX)
+* `vb6run` (Visual Basic 6 Runtime)
+* `wmp10` (Windows Media Player 10 - essential for launcher bypass)
+
 ## Installation
 
 1. **Download the Game**
